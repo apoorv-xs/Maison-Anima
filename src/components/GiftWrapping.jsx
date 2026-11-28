@@ -21,8 +21,8 @@ function GiftWrapping({ giftWrapping, setGiftWrapping, isGift, setIsGift, giftNo
             transition: 'all 0.3s'
           }}
         >
-          <h4 style={{ fontSize: '0.85rem', fontWeight: 500, color: '#1C1B1A', marginBottom: '6px' }}>Signature Rosso Box</h4>
-          <p style={{ fontSize: '0.75rem', color: '#6A6764', lineHeight: '1.4' }}>Complimentary signature Ancora Rosso boxes tied with green-red satin ribbon hooks.</p>
+          <h4 style={{ fontSize: '0.85rem', fontWeight: 500, color: '#1C1B1A', marginBottom: '6px' }}>Rosso Fiorentino Box</h4>
+          <p style={{ fontSize: '0.75rem', color: '#6A6764', lineHeight: '1.4' }}>Complimentary presentation box finished with woven cotton grosgrain ribbon.</p>
         </div>
         <div
           onClick={() => setGiftWrapping('eco')}

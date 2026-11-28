@@ -621,11 +621,10 @@ a {
 .card-image-wrapper {
     position: relative;
     width: 100%;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 3 / 4;
     overflow: hidden;
-    border-radius: 12px;
+    border-radius: 0px;
     background-color: #F6F3EF;
-    box-shadow: 0 10px 40px rgba(28, 27, 26, 0.02);
 }
 
 .product-image {
@@ -642,24 +641,21 @@ a {
 /* Quick Add Button Reveal */
 .quick-add-btn {
     position: absolute;
-    bottom: 30px;
+    bottom: 24px;
     left: 50%;
-    transform: translate(-50%, 20px);
-    background-color: rgba(253, 251, 247, 0.85);
+    transform: translate(-50%, 16px);
+    background-color: #FDFBF7;
     color: var(--text-dark);
     font-family: var(--font-sans);
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     font-weight: 500;
     text-transform: uppercase;
-    letter-spacing: 0.25em;
-    padding: 14px 28px;
-    border-radius: 25px;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    letter-spacing: 0.22em;
+    padding: 13px 26px;
+    border-radius: 0px;
     opacity: 0;
     transition: var(--transition-smooth);
-    border: 1px solid rgba(229, 226, 222, 0.5);
-    box-shadow: 0 10px 30px rgba(28, 27, 26, 0.05);
+    border: 1px solid var(--border-color);
 }
 
 .card-image-wrapper:hover .quick-add-btn {
@@ -1159,15 +1155,10 @@ a {
    8. SHOWCASE ELEVATION STYLES (MONOGRAM FOILS, STEAM, AND BOUTIQUE GRID)
    ============================================================================= */
 .monogram-gold {
-    background: linear-gradient(135deg, #CFAC62 0%, #EDD397 25%, #CFAC62 50%, #F5E7C4 75%, #A37F33 100%);
-    background-size: 200% auto;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: #B8924A;
     font-family: var(--font-serif);
     text-transform: uppercase;
     font-weight: 600;
-    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.15), 0px 0px 2px rgba(212, 175, 55, 0.3);
-    animation: goldShimmer 4s linear infinite;
     display: inline-block;
 }
 
@@ -1745,3 +1736,44 @@ a {
 }
 
 
+
+
+/* =============================================================================
+   12. ARCHITECTURAL LUXURY OVERRIDES (0px SHARP GEOMETRY & MOBILE GRID)
+   ============================================================================= */
+body {
+    font-family: var(--font-sans);
+}
+
+.luxury-cta,
+.checkout-btn,
+.apply-monogram-btn,
+.monogram-input,
+.section-card,
+.login-form-card,
+.preview-stage {
+    border-radius: 0px !important;
+}
+
+.preview-stage {
+    background: #F6F3EF !important;
+    box-shadow: none !important;
+}
+
+.stage-backdrop,
+.aura-glow {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        display: grid !important;
+        grid-template-columns: 1fr auto 1fr !important;
+        padding: 14px 16px !important;
+    }
+    .brand-logo-wrapper {
+        position: static !important;
+        transform: none !important;
+        justify-self: center;
+    }
+}

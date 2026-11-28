@@ -169,7 +169,7 @@ function ProductModal({ product, onClose }) {
                 <p>Hand-crafted in Tuscany, Italy. Built with select full-grain calfskin leather, hand-stained linings, and signature Anima light-gold hardware detailing. Measures 11.5" x 7.8" x 2".</p>
               )}
               {activeTab === 'packaging' && (
-                <p>Complimentary signature Ancora Rosso gift box with green-red satin ribbon included. Comes with digital authenticity certificates and elegant linen protective bags.</p>
+                <p>Complimentary Rosso Fiorentino gift box with grosgrain ribbon and unbleached cotton dust bag.</p>
               )}
             </div>
           </div>

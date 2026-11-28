@@ -28,18 +28,17 @@ function Cart() {
   if (localCheckoutStep === 'success') {
     return (
       <section className="editorial-section" style={{ minHeight: '80vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#FDFBF7' }}>
-        <div style={{ textAlign: 'center', maxWidth: '600px', padding: '40px', border: '1px solid #E5E2DE', borderRadius: '16px', backgroundColor: '#FFFFFF', boxShadow: '0 20px 50px rgba(0,0,0,0.03)' }}>
-          <div style={{ fontSize: '3rem', color: '#17382B', marginBottom: '24px' }}>✓</div>
+        <div style={{ textAlign: 'center', maxWidth: '600px', padding: '40px', border: '1px solid #E5E2DE', borderRadius: '0px', backgroundColor: '#FFFFFF' }}>
           <span style={{ fontSize: '0.75rem', color: '#B97C52', textTransform: 'uppercase', letterSpacing: '0.2em', display: 'block', marginBottom: '12px' }} className="font-sans">
-            Maison Virtual Registry
+            Private Client Order
           </span>
           <h2 className="font-serif" style={{ fontSize: '2.5rem', fontWeight: 400, color: '#1C1B1A', marginBottom: '20px' }}>
-            Order Curated
+            Order Confirmed
           </h2>
           <p className="product-description" style={{ fontSize: '0.95rem', lineHeight: '1.8', color: '#6A6764', marginBottom: '30px' }}>
-            Thank you. Your order has been successfully registered with our virtual boutique registry. Our Tuscan artisans are preparing your curated selection with complementary signature Ancora Rosso wrapping.
+            Thank you. Your order has been received by our Florence atelier and will ship in our complimentary linen dust bag and Rosso Fiorentino box.
           </p>
-          <Link to="/" style={{ display: 'inline-block', backgroundColor: '#1C1B1A', color: '#FFFFFF', fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.2em', padding: '16px 36px', borderRadius: '25px', transition: 'all 0.3s' }}>
+          <Link to="/" style={{ display: 'inline-block', backgroundColor: '#1C1B1A', color: '#FFFFFF', fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.2em', padding: '16px 36px', borderRadius: '0px', transition: 'all 0.3s' }}>
             Return to Home
           </Link>
         </div>

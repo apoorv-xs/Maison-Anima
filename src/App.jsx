@@ -10,7 +10,6 @@ import Header from './components/Header';
 import MenuDrawer from './components/MenuDrawer';
 import BagDrawer from './components/BagDrawer';
 import Footer from './components/Footer';
-import BoutiqueControls from './components/BoutiqueControls';
 import ErrorBoundary from './components/ErrorBoundary';
 
 // Pages
@@ -175,7 +174,6 @@ function AppShell() {
       </main>
 
       <Footer />
-      <BoutiqueControls />
     </div>
   );
 }

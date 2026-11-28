@@ -34,7 +34,7 @@ function CheckoutForm({ subtotal, onCheckoutComplete }) {
       return;
     }
     if (!validateCard(card)) {
-      alert("Security Validation Failed: Please enter a valid 13-19 digit card number conforming to Luhn check rules.");
+      alert("Please enter a valid card number.");
       return;
     }
 

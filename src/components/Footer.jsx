@@ -8,16 +8,16 @@ function Footer() {
         <div className="footer-brand-col">
           <div className="footer-logo">ANIMA</div>
           <p className="footer-tagline">
-            Preserving classical equestrian foundations through contemporary design, premium Italian artisanal leatherwork, and digital customization.
+            Vegetable-tanned Tuscan calfskin, solid brass hardware, and hand-stitched saddlery from Florence.
           </p>
         </div>
         
         <div className="footer-links-grid">
           <div className="links-col">
             <span className="links-title">Maison</span>
-            <Link to="/">The Concept</Link>
+            <Link to="/">House</Link>
             <Link to="/collections">Runway</Link>
-            <Link to="/customizer">Aura Jackie</Link>
+            <Link to="/customizer">Atelier Customizer</Link>
             <Link to="/journal">Maison Journal</Link>
           </div>
           
@@ -38,8 +38,8 @@ function Footer() {
       </div>
       
       <div className="footer-bottom font-sans">
-        <span>© 2026 Maison Anima Concept. All Rights Reserved.</span>
-        <span>Premium Experience Virtual Registry</span>
+        <span>© 2026 Maison Anima. Florence, Italy.</span>
+        <span>Private Client Services</span>
       </div>
     </footer>
   );

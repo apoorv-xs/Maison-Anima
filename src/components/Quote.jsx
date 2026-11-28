@@ -5,9 +5,9 @@ function Quote() {
     <section className="quote-section">
       <div className="quote-container">
         <p className="editorial-quote">
-          "An elegant dialogue between equestrian heritage and Italian avant-garde expression."
+          "Unlined calfskin, hand-waxed linen thread, and cast brass built to age over decades."
         </p>
-        <span className="quote-author font-sans">— Maison Anima Concept Study</span>
+        <span className="quote-author font-sans">— Via dei Calzaiuoli, Florence</span>
       </div>
     </section>
   );

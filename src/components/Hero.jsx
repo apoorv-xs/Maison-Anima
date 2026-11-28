@@ -9,7 +9,7 @@ function Hero() {
         <h5 className="hero-subtitle font-sans" id="heroSubtitle">Autumn Collection</h5>
         <h1 className="hero-title" id="heroTitle">EQUESTRIAN LUXURY</h1>
         <p className="hero-desc" id="heroDesc">
-          A conceptual study of classic Italian heritage re-imagined for the modern avant-garde collection.
+          Small-batch vegetable-tanned calfskin, hand-finished edges, and solid cast brass crafted in Florence.
         </p>
         <a href="#editorial" className="luxury-cta font-sans" id="heroCta">Explore Collection</a>
       </div>
