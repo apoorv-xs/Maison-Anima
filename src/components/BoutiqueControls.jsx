@@ -160,6 +160,16 @@ function BoutiqueControls() {
     return () => stopSoundscape();
   }, []);
 
+  React.useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 120) {
+        setShowTooltip(false);
+      }
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
     <>
       {/* Golden Ratio Alignment Layout Grid Overlay */}
