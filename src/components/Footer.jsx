@@ -39,7 +39,17 @@ function Footer() {
       
       <div className="footer-bottom font-sans">
         <span>© 2026 Maison Anima. Florence, Italy.</span>
-        <span>Private Client Services</span>
+        <span>
+          Private Client Services ·{' '}
+          <a
+            href="https://apoorv.qzz.io"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+          >
+            Built by Apoorv A S
+          </a>
+        </span>
       </div>
     </footer>
   );
